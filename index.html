@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1280" />
+    <title>ourshop24h7 - Marketplace that sells all kind of products</title>
+    <meta name="description" content="ourshop24h7 is your ultimate marketplace for all kinds of products. Shop everything you need in one place." />
+    <meta name="author" content="ourshop24h7" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <script>
+      // Synchronous script to prevent white flash
+      (function() {
+        try {
+          const theme = localStorage.getItem('theme') || 'dark';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <meta property="og:title" content="ourshop24h7" />
+    <meta property="og:description" content="A marketplace that sells all kind of products. Shop now on ourshop24h7." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/placeholder.svg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ourshop24h7" />
+    <meta name="twitter:description" content="A marketplace that sells all kind of products. Shop now on ourshop24h7." />
+    <meta name="twitter:image" content="/placeholder.svg" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
